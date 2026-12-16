@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://damiansvault.vercel.app/sitemap.xml
